@@ -1,0 +1,6 @@
+{
+  "name": "MídiaEscola - Agendamento Multimídia Escolar",
+  "description": "Sistema completo de agendamento de recursos multimídia e espaços pedagógicos com turnos matutino, vespertino e noturno, controle de 1ª a 5ª aula, turmas e disciplinas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
